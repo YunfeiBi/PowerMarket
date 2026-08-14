@@ -1,0 +1,39 @@
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.iml
+
+# Java build output
+backend/target/
+*.class
+*.jar
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python caches, environments, and generated models
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dataset/models/
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.yaml
+*.log
